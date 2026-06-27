@@ -1,0 +1,17 @@
+Interviewer: How has your sleep been recently?
+Patient: My family came to visit last weekend and we had a nice time. I've been trying to exercise more and eat healthier. I've been reading a lot of books recently. I've been watching TV and spending time with friends.
+
+Interviewer: How are you managing your daily activities?
+Patient: I went to the grocery store yesterday and bought some food. Sometimes I forget things but nothing too serious. I feel like I'm doing pretty well overall.
+
+Interviewer: How are things going at home?
+Patient: I enjoy going for walks in the park near my house. I sometimes feel anxious in crowded places. My mood has been mostly stable with some ups and downs.
+
+Interviewer: How are things going at home?
+Patient: My family came to visit last weekend and we had a nice time. I enjoy going for walks in the park near my house.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: Work has been a little stressful but I'm managing fine. I feel a bit disconnected sometimes but generally okay. I sometimes feel anxious in crowded places. I've been trying to exercise more and eat healthier.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I enjoy going for walks in the park near my house. Sometimes I have trouble sleeping but it's not too bad. I went to the grocery store yesterday and bought some food.

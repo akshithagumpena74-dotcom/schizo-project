@@ -1,0 +1,14 @@
+Interviewer: How are things going at home?
+Patient: I've been feeling a bit tired lately but mostly okay. I've been reading a lot of books recently. I've been trying to exercise more and eat healthier.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I talked to my doctor last week about my medication. I've been trying to exercise more and eat healthier. I've been feeling a bit tired lately but mostly okay. I enjoy going for walks in the park near my house.
+
+Interviewer: How are you managing your daily activities?
+Patient: I went to the grocery store yesterday and bought some food. Sometimes I forget things but nothing too serious.
+
+Interviewer: How are things going at home?
+Patient: Sometimes I have trouble sleeping but it's not too bad. I enjoy going for walks in the park near my house. I've been reading a lot of books recently.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I've been reading a lot of books recently. Work has been a little stressful but I'm managing fine. I've been feeling a bit tired lately but mostly okay. I sometimes feel anxious in crowded places.

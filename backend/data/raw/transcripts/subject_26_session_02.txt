@@ -1,0 +1,14 @@
+Interviewer: How has your mood been over the past week?
+Patient: I can't leave the house because they are waiting outside for me. I can hear my neighbors talking about me through the walls. The voices told me to do things I don't want to do. Sometimes I hear things that other people don't seem to hear.
+
+Interviewer: How are things going at home?
+Patient: Sometimes I feel like things around me aren't quite real. I can hear my neighbors talking about me through the walls. Sometimes I hear things that other people don't seem to hear. I can't leave the house because they are waiting outside for me.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: Sometimes I hear things that other people don't seem to hear. I haven't eaten in days because I think the food is poisoned. They are sending signals through the radio to control my thoughts. I haven't slept in days because I need to stay alert.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I haven't slept in days because I need to stay alert. The thoughts in my head don't feel like my own anymore.
+
+Interviewer: How has your mood been over the past week?
+Patient: People are conspiring against me and I have proof. I've stopped taking my medication because it's part of the plan.

@@ -1,0 +1,23 @@
+Interviewer: How has your mood been over the past week?
+Patient: I've been isolating myself from friends and family. Sometimes I feel like things around me aren't quite real.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I've been isolating myself from friends and family. I went to the grocery store yesterday and bought some food.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I've been trying to exercise more and eat healthier. My family came to visit last weekend and we had a nice time. The voices have been getting louder and harder to ignore. I've been having trouble taking care of myself.
+
+Interviewer: How has your mood been over the past week?
+Patient: I've been feeling a bit tired lately but mostly okay. I've been having trouble taking care of myself. I feel like people are watching me when I go outside.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I feel like someone is following me sometimes. Sometimes I hear things that other people don't seem to hear. My thoughts get confused and I lose track of what I was saying.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: Sometimes I hear things that other people don't seem to hear. I get very anxious for no clear reason. My thoughts get confused and I lose track of what I was saying. My sleep has been very disturbed and I have strange dreams.
+
+Interviewer: How has your sleep been recently?
+Patient: I feel like people are watching me when I go outside. I get very anxious for no clear reason. I sometimes feel like my thoughts are being read by others. My thoughts get confused and I lose track of what I was saying.
+
+Interviewer: How are you managing your daily activities?
+Patient: My thoughts get confused and I lose track of what I was saying. I've been having trouble concentrating on simple tasks.

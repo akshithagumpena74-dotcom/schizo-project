@@ -1,0 +1,23 @@
+Interviewer: How has your sleep been recently?
+Patient: I've been watching TV and spending time with friends. I've been trying to exercise more and eat healthier. I feel like I'm doing pretty well overall. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I sometimes feel anxious in crowded places. Sometimes I have trouble sleeping but it's not too bad. I've been reading a lot of books recently.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: Sometimes I have trouble sleeping but it's not too bad. I sometimes feel anxious in crowded places.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: Sometimes I have trouble sleeping but it's not too bad. I went to the grocery store yesterday and bought some food.
+
+Interviewer: How has your sleep been recently?
+Patient: My mood has been mostly stable with some ups and downs. I enjoy going for walks in the park near my house. Sometimes I forget things but nothing too serious.
+
+Interviewer: How has your sleep been recently?
+Patient: I went to the grocery store yesterday and bought some food. Sometimes I have trouble sleeping but it's not too bad. I've been feeling a bit tired lately but mostly okay. My family came to visit last weekend and we had a nice time.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I went to the grocery store yesterday and bought some food. Work has been a little stressful but I'm managing fine. I sometimes feel anxious in crowded places.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I feel a bit disconnected sometimes but generally okay. I've been trying to exercise more and eat healthier. I feel like I'm doing pretty well overall.

@@ -1,0 +1,23 @@
+Interviewer: How are things going at home?
+Patient: I've been watching TV and spending time with friends. Sometimes I forget things but nothing too serious. My family came to visit last weekend and we had a nice time. Sometimes I have trouble sleeping but it's not too bad.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: Work has been a little stressful but I'm managing fine. I've been feeling a bit tired lately but mostly okay. Sometimes I have trouble sleeping but it's not too bad. I went to the grocery store yesterday and bought some food.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: My mood has been mostly stable with some ups and downs. I feel like I'm doing pretty well overall. I've been watching TV and spending time with friends.
+
+Interviewer: How has your mood been over the past week?
+Patient: My mood has been mostly stable with some ups and downs. Sometimes I forget things but nothing too serious.
+
+Interviewer: How has your mood been over the past week?
+Patient: I've been feeling a bit tired lately but mostly okay. I feel like I'm doing pretty well overall. My mood has been mostly stable with some ups and downs.
+
+Interviewer: How has your mood been over the past week?
+Patient: My mood has been mostly stable with some ups and downs. I've been watching TV and spending time with friends. I feel like I'm doing pretty well overall.
+
+Interviewer: How are things going at home?
+Patient: I've been feeling a bit tired lately but mostly okay. Sometimes I have trouble sleeping but it's not too bad. I've been watching TV and spending time with friends.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I've been watching TV and spending time with friends. I feel like I'm doing pretty well overall. I went to the grocery store yesterday and bought some food.

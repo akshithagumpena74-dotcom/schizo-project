@@ -1,0 +1,17 @@
+Interviewer: How has your mood been over the past week?
+Patient: Work has been a little stressful but I'm managing fine. Sometimes I have trouble sleeping but it's not too bad. I sometimes feel anxious in crowded places. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: How has your sleep been recently?
+Patient: I've been watching TV and spending time with friends. Sometimes I have trouble sleeping but it's not too bad. Work has been a little stressful but I'm managing fine. I feel like I'm doing pretty well overall.
+
+Interviewer: How are things going at home?
+Patient: My mood has been mostly stable with some ups and downs. I've been trying to exercise more and eat healthier.
+
+Interviewer: How are you managing your daily activities?
+Patient: I went to the grocery store yesterday and bought some food. Work has been a little stressful but I'm managing fine. My family came to visit last weekend and we had a nice time. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: My mood has been mostly stable with some ups and downs. I talked to my doctor last week about my medication. I sometimes feel anxious in crowded places. Sometimes I forget things but nothing too serious.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: I've been feeling a bit tired lately but mostly okay. I feel like I'm doing pretty well overall.

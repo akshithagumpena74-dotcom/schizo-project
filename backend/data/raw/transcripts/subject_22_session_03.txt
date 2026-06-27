@@ -1,0 +1,17 @@
+Interviewer: Have you been spending time with family or friends?
+Patient: I've been feeling a bit tired lately but mostly okay. Sometimes I have trouble sleeping but it's not too bad.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: I feel like I'm doing pretty well overall. I've been trying to exercise more and eat healthier. I talked to my doctor last week about my medication.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I sometimes feel anxious in crowded places. Work has been a little stressful but I'm managing fine. Sometimes I have trouble sleeping but it's not too bad. I've been watching TV and spending time with friends.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I've been watching TV and spending time with friends. I feel a bit disconnected sometimes but generally okay.
+
+Interviewer: How has your sleep been recently?
+Patient: I talked to my doctor last week about my medication. Sometimes I have trouble sleeping but it's not too bad. I feel a bit disconnected sometimes but generally okay.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I went to the grocery store yesterday and bought some food. My family came to visit last weekend and we had a nice time. My mood has been mostly stable with some ups and downs.

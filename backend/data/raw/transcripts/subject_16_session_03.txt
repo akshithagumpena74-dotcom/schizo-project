@@ -1,0 +1,14 @@
+Interviewer: Have you been spending time with family or friends?
+Patient: Sometimes I have trouble sleeping but it's not too bad. My emotions feel flat and I don't enjoy things I used to. I feel like I'm being controlled by outside forces sometimes. My family came to visit last weekend and we had a nice time.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I get very anxious for no clear reason. I've been feeling a bit tired lately but mostly okay. I feel like people are watching me when I go outside. The voices have been getting louder and harder to ignore.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I've been having trouble concentrating on simple tasks. My sleep has been very disturbed and I have strange dreams.
+
+Interviewer: How has your sleep been recently?
+Patient: I've been having trouble taking care of myself. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: How has your mood been over the past week?
+Patient: Sometimes I hear things that other people don't seem to hear. The voices have been getting louder and harder to ignore.

@@ -1,0 +1,20 @@
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I went to the grocery store yesterday and bought some food. Sometimes I have trouble sleeping but it's not too bad. I feel a bit disconnected sometimes but generally okay. I've been trying to exercise more and eat healthier.
+
+Interviewer: How has your mood been over the past week?
+Patient: I enjoy going for walks in the park near my house. I sometimes feel anxious in crowded places. Work has been a little stressful but I'm managing fine. I've been reading a lot of books recently.
+
+Interviewer: How has your mood been over the past week?
+Patient: I've been trying to exercise more and eat healthier. Sometimes I forget things but nothing too serious. I've been reading a lot of books recently.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: Sometimes I forget things but nothing too serious. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: I feel like I'm doing pretty well overall. I've been reading a lot of books recently. I enjoy going for walks in the park near my house.
+
+Interviewer: How has your mood been over the past week?
+Patient: I've been reading a lot of books recently. I talked to my doctor last week about my medication. I've been feeling a bit tired lately but mostly okay. I feel a bit disconnected sometimes but generally okay.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I talked to my doctor last week about my medication. I've been feeling a bit tired lately but mostly okay. Sometimes I forget things but nothing too serious.

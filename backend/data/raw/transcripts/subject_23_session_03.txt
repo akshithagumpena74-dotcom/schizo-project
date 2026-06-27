@@ -1,0 +1,23 @@
+Interviewer: How has your mood been over the past week?
+Patient: Sometimes I feel like things around me aren't quite real. I don't always trust the people around me. Sometimes I hear things that other people don't seem to hear. I went to the grocery store yesterday and bought some food.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: I get very anxious for no clear reason. I've been having trouble concentrating on simple tasks. My family came to visit last weekend and we had a nice time.
+
+Interviewer: Can you describe any unusual experiences you've had?
+Patient: My family came to visit last weekend and we had a nice time. My thoughts get confused and I lose track of what I was saying. Sometimes I have trouble sleeping but it's not too bad. I've been trying to exercise more and eat healthier.
+
+Interviewer: How are you managing your daily activities?
+Patient: My thoughts get confused and I lose track of what I was saying. I've been feeling a bit tired lately but mostly okay. I feel like I'm being controlled by outside forces sometimes.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: I feel like I'm being controlled by outside forces sometimes. Sometimes the TV seems to be talking directly to me.
+
+Interviewer: How has your mood been over the past week?
+Patient: My thoughts get confused and I lose track of what I was saying. My sleep has been very disturbed and I have strange dreams. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: My thoughts get confused and I lose track of what I was saying. My family came to visit last weekend and we had a nice time. I've been having trouble concentrating on simple tasks. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: I sometimes feel like my thoughts are being read by others. Sometimes I feel like things around me aren't quite real.

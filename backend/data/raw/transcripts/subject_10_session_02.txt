@@ -1,0 +1,14 @@
+Interviewer: How are you managing your daily activities?
+Patient: I feel like I'm doing pretty well overall. Work has been a little stressful but I'm managing fine. I feel a bit disconnected sometimes but generally okay. I've been trying to exercise more and eat healthier.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: My family came to visit last weekend and we had a nice time. I've been reading a lot of books recently.
+
+Interviewer: How has your sleep been recently?
+Patient: My family came to visit last weekend and we had a nice time. I went to the grocery store yesterday and bought some food.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I've been trying to exercise more and eat healthier. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: How are things going at home?
+Patient: I've been trying to exercise more and eat healthier. My mood has been mostly stable with some ups and downs. I talked to my doctor last week about my medication.

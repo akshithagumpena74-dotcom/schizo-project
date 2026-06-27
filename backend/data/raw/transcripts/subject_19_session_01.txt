@@ -1,0 +1,17 @@
+Interviewer: Have you been spending time with family or friends?
+Patient: I went to the grocery store yesterday and bought some food. I sometimes feel anxious in crowded places. I feel a bit disconnected sometimes but generally okay. I enjoy going for walks in the park near my house.
+
+Interviewer: How are you managing your daily activities?
+Patient: My mood has been mostly stable with some ups and downs. I enjoy going for walks in the park near my house. I feel like I'm doing pretty well overall. I sometimes feel anxious in crowded places.
+
+Interviewer: How has your mood been over the past week?
+Patient: I feel a bit disconnected sometimes but generally okay. I feel like I'm doing pretty well overall. Sometimes I forget things but nothing too serious.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: My family came to visit last weekend and we had a nice time. I've been watching TV and spending time with friends. My mood has been mostly stable with some ups and downs. I talked to my doctor last week about my medication.
+
+Interviewer: How has your sleep been recently?
+Patient: My family came to visit last weekend and we had a nice time. My mood has been mostly stable with some ups and downs. Sometimes I forget things but nothing too serious. I went to the grocery store yesterday and bought some food.
+
+Interviewer: How are you managing your daily activities?
+Patient: I enjoy going for walks in the park near my house. My family came to visit last weekend and we had a nice time. I feel a bit disconnected sometimes but generally okay. I feel like I'm doing pretty well overall.

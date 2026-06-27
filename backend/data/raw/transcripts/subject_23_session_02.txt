@@ -1,0 +1,20 @@
+Interviewer: Have you been spending time with family or friends?
+Patient: My family came to visit last weekend and we had a nice time. I get very anxious for no clear reason. My sleep has been very disturbed and I have strange dreams.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I've been feeling a bit tired lately but mostly okay. I've been having trouble concentrating on simple tasks.
+
+Interviewer: How are you managing your daily activities?
+Patient: My emotions feel flat and I don't enjoy things I used to. I get very anxious for no clear reason. Sometimes the TV seems to be talking directly to me.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I went to the grocery store yesterday and bought some food. I've been having trouble taking care of myself.
+
+Interviewer: How are things going at home?
+Patient: Sometimes the TV seems to be talking directly to me. I've been having trouble taking care of myself.
+
+Interviewer: How has your sleep been recently?
+Patient: I sometimes feel like my thoughts are being read by others. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I sometimes feel like my thoughts are being read by others. I've been having trouble concentrating on simple tasks. Sometimes the TV seems to be talking directly to me.

@@ -1,0 +1,20 @@
+Interviewer: How has your mood been over the past week?
+Patient: I went to the grocery store yesterday and bought some food. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: How has your sleep been recently?
+Patient: I've been having trouble concentrating on simple tasks. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: My emotions feel flat and I don't enjoy things I used to. I went to the grocery store yesterday and bought some food. I don't always trust the people around me. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I get very anxious for no clear reason. I sometimes feel like my thoughts are being read by others.
+
+Interviewer: How are you managing your daily activities?
+Patient: I feel like people are watching me when I go outside. I feel like there are hidden messages meant for me.
+
+Interviewer: How has your mood been over the past week?
+Patient: I feel like I'm being controlled by outside forces sometimes. I feel like there are hidden messages meant for me. Sometimes I feel like things around me aren't quite real. My thoughts get confused and I lose track of what I was saying.
+
+Interviewer: How has your sleep been recently?
+Patient: I've been having trouble taking care of myself. My thoughts get confused and I lose track of what I was saying. I've been trying to exercise more and eat healthier. I feel like there are hidden messages meant for me.

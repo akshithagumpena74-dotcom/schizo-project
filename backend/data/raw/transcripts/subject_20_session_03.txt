@@ -1,0 +1,23 @@
+Interviewer: How are you managing your daily activities?
+Patient: I've been feeling a bit tired lately but mostly okay. My mood has been mostly stable with some ups and downs. I sometimes feel anxious in crowded places. I've been reading a lot of books recently.
+
+Interviewer: Are you still taking your medication as prescribed?
+Patient: I enjoy going for walks in the park near my house. Sometimes I forget things but nothing too serious. I've been watching TV and spending time with friends. Sometimes I have trouble sleeping but it's not too bad.
+
+Interviewer: How are you managing your daily activities?
+Patient: My family came to visit last weekend and we had a nice time. I sometimes feel anxious in crowded places. My mood has been mostly stable with some ups and downs.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: Work has been a little stressful but I'm managing fine. I talked to my doctor last week about my medication. I sometimes feel anxious in crowded places. I feel like I'm doing pretty well overall.
+
+Interviewer: How are things going at home?
+Patient: I feel like I'm doing pretty well overall. I've been watching TV and spending time with friends.
+
+Interviewer: Have you been spending time with family or friends?
+Patient: I feel like I'm doing pretty well overall. Sometimes I forget things but nothing too serious. My mood has been mostly stable with some ups and downs.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: I've been feeling a bit tired lately but mostly okay. Sometimes I forget things but nothing too serious. I enjoy going for walks in the park near my house. I talked to my doctor last week about my medication.
+
+Interviewer: How has your mood been over the past week?
+Patient: I went to the grocery store yesterday and bought some food. Sometimes I forget things but nothing too serious. I've been trying to exercise more and eat healthier. I feel a bit disconnected sometimes but generally okay.

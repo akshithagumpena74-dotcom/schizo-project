@@ -1,0 +1,20 @@
+Interviewer: How are you managing your daily activities?
+Patient: Sometimes I forget things but nothing too serious. I've been watching TV and spending time with friends.
+
+Interviewer: Can you tell me how you've been feeling lately?
+Patient: My family came to visit last weekend and we had a nice time. I talked to my doctor last week about my medication.
+
+Interviewer: How has your sleep been recently?
+Patient: I feel a bit disconnected sometimes but generally okay. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: How has your sleep been recently?
+Patient: I went to the grocery store yesterday and bought some food. My family came to visit last weekend and we had a nice time. My mood has been mostly stable with some ups and downs. I've been watching TV and spending time with friends.
+
+Interviewer: How are you managing your daily activities?
+Patient: Work has been a little stressful but I'm managing fine. I've been watching TV and spending time with friends.
+
+Interviewer: How has your sleep been recently?
+Patient: I feel a bit disconnected sometimes but generally okay. My family came to visit last weekend and we had a nice time. Work has been a little stressful but I'm managing fine. I've been feeling a bit tired lately but mostly okay.
+
+Interviewer: How has your mood been over the past week?
+Patient: My mood has been mostly stable with some ups and downs. I've been feeling a bit tired lately but mostly okay. I feel like I'm doing pretty well overall.
